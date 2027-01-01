@@ -18,7 +18,7 @@ it:
 
   STR_MEDAL_ALIEN_BASE_ASSAULT: "Croce Terrestre"
   STR_MEDAL_ALIEN_BASE_ASSAULT_DESCRIPTION: "Data ad un soldato che ha fatto parte di un'incursione ad una base aliena che ha avuto successo."
-  STR_MEDAL_ALIEN_BASE_ASSAULT_UFOPEDIA: ''Posiziona la tua armata in un pericolo mortale, ed essa sopravviverà; immergila in uno stretto disperato, ed essa tornerà in sicurezza. - Sun Tzu' {NEWLINE}{NEWLINE} Ogni attacco ad una base nemica è un passo avanti verso la vittoria. Distruggere il nemico ai loro nodi di potere ci garantisce un progresso verso la supremazia suprema. {NEWLINE}{NEWLINE} Questo encomio viene presentato ai soldati che partecipano ad un assalto ad una base aliena. Questa può essere assegnata tre volte.'
+  STR_MEDAL_ALIEN_BASE_ASSAULT_UFOPEDIA: "'Posiziona la tua armata in un pericolo mortale, ed essa sopravviverà; immergila in uno stretto disperato, ed essa tornerà in sicurezza. - Sun Tzu' {NEWLINE}{NEWLINE} Ogni attacco ad una base nemica è un passo avanti verso la vittoria. Distruggere il nemico ai loro nodi di potere ci garantisce un progresso verso la supremazia suprema. {NEWLINE}{NEWLINE} Questo encomio viene presentato ai soldati che partecipano ad un assalto ad una base aliena. Questa può essere assegnata tre volte.'"
 
   STR_MEDAL_ALIEN_SOLDIERS_KILLED_ALL_RACES: "Ordine del Martello"
   STR_MEDAL_ALIEN_SOLDIERS_KILLED_ALL_RACES_DESCRIPTION: "Data ad un soldato che ha ucciso soldati alieni di tutti i tipi."
@@ -209,7 +209,7 @@ it:
 
   STR_MEDAL_TOTAL_LONE_SURVIVOR: "Stella al Valore"
   STR_MEDAL_TOTAL_LONE_SURVIVOR_DESCRIPTION: "Data ad un soldato che è stato l'ultimo sopravvissuto di una missione."
-  STR_MEDAL_TOTAL_LONE_SURVIVOR_UFOPEDIA: ''Non mi arrenderò mai. La mia nazione si aspetta che io sia fisicamente più duro e mentalmente più forte dei miei nemici. Se abbattuto, io mi rialzerò: ogni volta. Attingerò da ogni grammo di forza rimasta per proteggere i miei compagni di squadra e per portare a termine la nostra missione. Io non sono mai fuori combattimento.'{NEWLINE} -- Marcus Luttrell {NEWLINE} {NEWLINE} Quando ormai la squadra è stata quasi eliminata del tutto, questo soldato ha mantenuto il sangue freddo ed è riuscito a riportare a casa la nave. {NEWLINE} {NEWLINE} L'unico superstite di una missione riceve questa medaglia una sola volta.'
+  STR_MEDAL_TOTAL_LONE_SURVIVOR_UFOPEDIA: "'Non mi arrenderò mai. La mia nazione si aspetta che io sia fisicamente più duro e mentalmente più forte dei miei nemici. Se abbattuto, io mi rialzerò: ogni volta. Attingerò da ogni grammo di forza rimasta per proteggere i miei compagni di squadra e per portare a termine la nostra missione. Io non sono mai fuori combattimento.'{NEWLINE} -- Marcus Luttrell {NEWLINE} {NEWLINE} Quando ormai la squadra è stata quasi eliminata del tutto, questo soldato ha mantenuto il sangue freddo ed è riuscito a riportare a casa la nave. {NEWLINE} {NEWLINE} L'unico superstite di una missione riceve questa medaglia una sola volta.'"
 
   STR_MEDAL_TOTAL_MISSION_COUNT: "Croce Militare"
   STR_MEDAL_TOTAL_MISSION_COUNT_DESCRIPTION: "Data ad un soldato che ha partecipato a molte missioni."

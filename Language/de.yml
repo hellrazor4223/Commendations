@@ -2,7 +2,7 @@ de:
 #BEGIN COMMENDATIONS
   STR_MEDAL_ALIENS_KILLED: "Verdienst-Stern"
   STR_MEDAL_ALIENS_KILLED_DESCRIPTION: "Wird an einen Soldaten vergeben, der viele Außerirdische getötet hat."
-  STR_MEDAL_ALIENS_KILLED_UFOPEDIA: "\"Wir können dem Feind die unannehmbaren Kosten seines Kampfes demonstrieren, indem wir:{NEWLINE}  in sein Territorium eindringen;{NEWLINE}  Operationen durchführen, um sein Leiden zu erhöhen;{NEWLINE}  oder indem wir den Feind zermürben."{NEWLINE}  --Clausewitz{NEWLINE}{NEWLINE}Diese Auszeichnung wird an einen Soldaten vergeben, der seine Tödlichkeit bewiesen hat und viele Außerirdische getötet hat.{NEWLINE}{NEWLINE}Die Berechtigung für diese Auszeichnung beginnt bei 10 Kills. Danach gibt es für jeweils weitere 10 Kills eine zusätzliche Auszeichnung."
+  STR_MEDAL_ALIENS_KILLED_UFOPEDIA: "'Wir können dem Feind die unannehmbaren Kosten seines Kampfes demonstrieren, indem wir:{NEWLINE}  in sein Territorium eindringen;{NEWLINE}  Operationen durchführen, um sein Leiden zu erhöhen;{NEWLINE}  oder indem wir den Feind zermürben.'{NEWLINE}  --Clausewitz{NEWLINE}{NEWLINE}Diese Auszeichnung wird an einen Soldaten vergeben, der seine Tödlichkeit bewiesen hat und viele Außerirdische getötet hat.{NEWLINE}{NEWLINE}Die Berechtigung für diese Auszeichnung beginnt bei 10 Kills. Danach gibt es für jeweils weitere 10 Kills eine zusätzliche Auszeichnung."
 
   STR_MEDAL_ALIENS_KILLED_BY_INCENDIARY: "Inferno-Stern"
   STR_MEDAL_ALIENS_KILLED_BY_INCENDIARY_DESCRIPTION: "Wird an einen Soldaten vergeben, der mit Brandwaffen Außerirdische getötet hat."
