@@ -1,0 +1,13 @@
+#OpenXcom Commendations Mod by: hellrazor, Shoes, Ivan Dogovich
+
+#Prerequisites:
+This mod requires at least:
+OXCE: OXCE v8.71+ see: https://openxcom.org/forum/index.php/topic,5258.0.html
+or newer (Newer Versions can include changes, which requires the mod to be updated or patched)
+Please report all issues and bugs here: http://openxcom.org/forum/index.php/topic,3048.0.html
+
+#Install instructions:
+ - Go to your Mod folder and delete the old "Commemdations" directory.
+ - Extract Zip file
+ - Copy over the directory "Commendations" in your user mods directory.
+ - Active "Commendations" under Mods
